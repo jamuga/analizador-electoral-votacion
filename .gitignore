@@ -1,10 +1,25 @@
-.env
-venv/
+# Python
 __pycache__/
 *.pyc
-*.log
-*.sqlite
-*.key
+*.pyo
+
+# Virtual env
+venv/
+
+# Secrets
+.env
 *.pem
+*.key
 *.crt
 *.csr
+*.p12
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
